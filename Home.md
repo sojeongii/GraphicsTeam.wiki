@@ -10,7 +10,7 @@ The following image is a scene from a shooting game.
 * You can choose whether to set the difficulty to hard before starting the game with a total of 5 stages.
 * When the game starts, targets such as space junk appear.
 * you can shoot missiles with five guns(=hemispheres) at the same time by clicking on the target.
-* When an unhit target touches the gun, it disappears and the number of missiles decreases.
+* When the target falls on the ground, the number of guns decreases.
 * The gun is the same as life and the game is over when all lives are gone.
 * If you hit a recovery item among the targets, your life will increase.  
 
@@ -18,3 +18,8 @@ The following image is a scene from a shooting game.
 * Geometry: Various objects using JavaScript 3D library three.js
 * Light interation: The color of the moon changes when you go to the next stage
 * Texture mapping: Texture mapping on objects to express space trash and the moon
+
+## Texture images we used
+moon | space junk 
+---- | ---- 
+![moon](https://user-images.githubusercontent.com/74609302/141523742-dc6999e4-ccbd-4474-998c-02cec695d3ad.jpg) | ![spacejunk](https://user-images.githubusercontent.com/74609302/141524032-ad92fa08-1bed-4162-82c6-3f5679720a0c.jpg)
