@@ -7,8 +7,9 @@ The following image is a scene from a shooting game.
 <br/>![PTE](https://user-images.githubusercontent.com/74609302/141517992-358312b4-cddd-48ee-ab68-2ac2f8777d19.png)
 
 ## Description
-* You can choose whether to set the difficulty to hard before starting the game.
-* When the game starts, targets such as space debris appear.
-* you can attack in 5 hemispheres at the same time by clicking on the target.
-* When an unhit target touches the hemisphere, it disappears and the attack power decreases.
-* The hemisphere is the same as life and the game is over when all hemispheres are gone.
+* You can choose whether to set the difficulty to hard before starting the game with a total of 5 stages.
+* When the game starts, targets such as space junk appear.
+* you can shoot missiles with five guns(=hemispheres) at the same time by clicking on the target.
+* When an unhit target touches the gun, it disappears and the number of missiles decreases.
+* The gun is the same as life and the game is over when all lives are gone.
+* If you hit a recovery item among the targets, your life will increase.
