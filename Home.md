@@ -20,6 +20,7 @@ The following image is a scene from a shooting game.
 * Texture mapping: Texture mapping on objects to express space trash and the moon
 
 ## Texture images we used
-moon | space junk 
+Moon | Space junk 
 ---- | ---- 
 ![moon](https://user-images.githubusercontent.com/74609302/141523742-dc6999e4-ccbd-4474-998c-02cec695d3ad.jpg) | ![spacejunk](https://user-images.githubusercontent.com/74609302/141524032-ad92fa08-1bed-4162-82c6-3f5679720a0c.jpg)
+  
