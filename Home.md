@@ -11,3 +11,4 @@ The following image is a scene from a shooting game.
 * When the game starts, targets such as space debris appear.
 * you can attack in 5 hemispheres at the same time by clicking on the target.
 * When an unhit target touches the hemisphere, it disappears and the attack power decreases.
+* The hemisphere is the same as life and the game is over when all hemispheres are gone.
