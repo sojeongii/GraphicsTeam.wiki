@@ -4,7 +4,7 @@ Welcome to the GraphicsTeam wiki!
 This is a term-project of computer graphics lectures.  
 We created a game using HTML, CSS, and JavaScript.  
 The following image is a scene from a shooting game.  
-<br/>![PTE](https://user-images.githubusercontent.com/74609302/141517992-358312b4-cddd-48ee-ab68-2ac2f8777d19.png)
+<br/>![PTE](https://user-images.githubusercontent.com/74609302/141517992-358312b4-cddd-48ee-ab68-2ac2f8777d19.png)  
 
 ## Description
 * You can choose whether to set the difficulty to hard before starting the game with a total of 5 stages.
@@ -12,4 +12,9 @@ The following image is a scene from a shooting game.
 * you can shoot missiles with five guns(=hemispheres) at the same time by clicking on the target.
 * When an unhit target touches the gun, it disappears and the number of missiles decreases.
 * The gun is the same as life and the game is over when all lives are gone.
-* If you hit a recovery item among the targets, your life will increase.
+* If you hit a recovery item among the targets, your life will increase.  
+
+## Key Features
+* Geometry: Various objects using JavaScript 3D library three.js
+* Light interation: The color of the moon changes when you go to the next stage
+* Texture mapping: Texture mapping on objects to express space trash and the moon
