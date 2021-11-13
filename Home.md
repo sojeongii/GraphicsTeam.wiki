@@ -23,4 +23,13 @@ The following image is a scene from a shooting game.
 Moon | Space junk 
 ---- | ---- 
 ![moon](https://user-images.githubusercontent.com/74609302/141523742-dc6999e4-ccbd-4474-998c-02cec695d3ad.jpg) | ![spacejunk](https://user-images.githubusercontent.com/74609302/141524032-ad92fa08-1bed-4162-82c6-3f5679720a0c.jpg)
+
+## Team members
+201835523 정수민
+201935098 이소정
+201935118 임수현
+201935135 조수현
+
+
+
   
