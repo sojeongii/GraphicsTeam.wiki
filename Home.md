@@ -14,7 +14,7 @@ The following image is a scene from a shooting game.
 * The gun is the same as life and the game is over when all lives are gone.
 * If you hit a recovery item among the targets, your life will increase.  
 
-## Key Features
+## Key features
 * Geometry: Various objects using JavaScript 3D library three.js
 * Light interation: The color of the moon changes when you go to the next stage
 * Texture mapping: Texture mapping on objects to express space trash and the moon
